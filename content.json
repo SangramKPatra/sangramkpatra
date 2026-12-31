@@ -1,0 +1,87 @@
+{
+  "profile": {
+    "name": "Sangram Kpatra",
+    "role": "Developer & Designer",
+    "roleWords": ["Developer", "Designer", "Problem solver"],
+    "bio": "I build things that live on the web. I like making tools and interfaces that are simple, useful, and a little unexpected.",
+    "status": "Available for freelance",
+    "avatar": "portrait.webp",
+    "socials": {
+      "github": "https://github.com/sangramkpatra",
+      "linkedin": "https://linkedin.com/in/sangramkpatra",
+      "twitter": "https://twitter.com/sangramkpatra",
+      "instagram": "https://instagram.com/sangramkpatra"
+    },
+    "contact": {
+      "email": "hello@sangramkpatra.com",
+      "whatsapp": "+1234567890"
+    }
+  },
+  "skills": [
+    { "name": "React", "icon": "SiReact", "url": "https://react.dev" },
+    { "name": "TypeScript", "icon": "SiTypescript", "url": "https://www.typescriptlang.org" },
+    { "name": "Tailwind CSS", "icon": "SiTailwindcss", "url": "https://tailwindcss.com" },
+    { "name": "Node.js", "icon": "SiNodedotjs", "url": "https://nodejs.org" },
+    { "name": "Python", "icon": "SiPython", "url": "https://www.python.org" },
+    { "name": "Django", "icon": "SiDjango", "url": "https://www.djangoproject.com" },
+    { "name": "PostgreSQL", "icon": "SiPostgresql", "url": "https://www.postgresql.org" },
+    { "name": "Firebase", "icon": "SiFirebase", "url": "https://firebase.google.com" },
+    { "name": "Git", "icon": "SiGit", "url": "https://git-scm.com" }
+  ],
+  "projects": [
+    {
+      "title": "Task Commander",
+      "description": "A command-line task manager with natural language processing and smart scheduling.",
+      "tags": ["React", "TypeScript", "NLP"],
+      "image": "projects/task-commander.webp",
+      "links": [
+        { "label": "Live demo", "url": "https://taskcommander.dev" },
+        { "label": "Source", "url": "https://github.com/sangramkpatra/task-commander" }
+      ]
+    },
+    {
+      "title": "Portfolio Site",
+      "description": "A modern, responsive portfolio site with Present feature, timeline, and contact form.",
+      "tags": ["Vite", "React", "Tailwind"],
+      "image": "projects/portfolio-site.webp",
+      "links": [
+        { "label": "Live demo", "url": "https://portfolio.sangramkpatra.com" }
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "year": "2024",
+      "startDate": "2024-01-01",
+      "endDate": null,
+      "role": "Senior Developer",
+      "company": "Tech Corp",
+      "description": "Leading frontend development for enterprise applications.",
+      "tags": ["React", "TypeScript", "Node.js"]
+    },
+    {
+      "year": "2022",
+      "startDate": "2022-01-01",
+      "endDate": "2023-12-31",
+      "role": "Full Stack Developer",
+      "company": "Startup Inc",
+      "description": "Built and maintained multiple web applications using modern frameworks.",
+      "tags": ["React", "Python", "Django"]
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Developer of the Year",
+      "year": "2024",
+      "description": "Recognized for outstanding contributions to open source and internal tools.",
+      "issuer": "Tech Association",
+      "date": "2024-11"
+    }
+  ],
+  "timeline": [],
+  "contactForm": {
+    "invitation": "Questions, ideas, or a project in mind? Send a message and I'll get back to you within two days.",
+    "successMessage": "Message sent. I'll reply within two days.",
+    "limits": { "name": 50, "email": 50, "subject": 50, "message": 500 }
+  }
+}

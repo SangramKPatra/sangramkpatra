@@ -1,0 +1,150 @@
+/* ==========================================================================
+ * Design tokens
+ * ========================================================================== */
+
+:root {
+  /* -- Color palette (UI.md §2.1) ------------------------------------------ */
+  --ink-900: #0b1020;
+  --ink-800: #121935;
+  --line: #26305a;
+  --paper: #eef1ff;
+  --paper-dim: #a9b1d6;
+  --signal: #8b7cff;
+  --warm: #ffb86b;
+  --danger: #ff7a90;
+
+  /* -- Typography (UI.md §2.2) --------------------------------------------- */
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Source Sans 3", system-ui, sans-serif;
+
+  /* -- Spacing (UI.md §2.3) ------------------------------------------------ */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 7rem;
+
+  /* -- Container ----------------------------------------------------------- */
+  --container-max: 1100px;
+  --container-padding: 1rem;
+  --container-padding-lg: 1.5rem;
+
+  /* -- Motion (UI.md §12) -------------------------------------------------- */
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --duration-slow: 400ms;
+
+  /* -- Border radius (UI.md §2.3) ------------------------------------------ */
+  --radius-tag: 999px;
+  --radius-button: 10px;
+  --radius-card: 16px;
+  --radius-field: 10px;
+
+  /* -- Header -------------------------------------------------------------- */
+  --header-height: 64px;
+  --header-offset: 80px;
+}
+
+/* ==========================================================================
+ * Base reset & global styles
+ * ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.65;
+  max-width: 62ch;
+  color: var(--paper);
+  background: var(--ink-900);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0;
+}
+
+a {
+  color: var(--signal);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+input, textarea {
+  font: inherit;
+}
+
+/* ==========================================================================
+ * Print stylesheet (UI.md §11 — PDF handout)
+ * ========================================================================== */
+
+@media print {
+  @page {
+    size: 16in 9in;
+    margin: 0;
+  }
+
+  body {
+    background: white;
+    color: black;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  a {
+    color: black;
+    text-decoration: underline;
+  }
+}
+
+/* ==========================================================================
+ * Reduced motion
+ * ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
