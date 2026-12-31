@@ -160,7 +160,7 @@ export default function Intro() {
               />
 
               {/* Fallback avatar if image fails */}
-              <div className="absolute inset-0 flex items-center justify-center bg-ink-800 rounded-[var(--radius-card)]">
+              <div className="absolute inset-0 flex items-center justify-center bg-ink-800 rounded-[var(--radius-card)] -z-20">
                 <span className="font-display font-bold text-6xl text-signal">{initials}</span>
               </div>
             </div>
@@ -168,7 +168,7 @@ export default function Intro() {
         </div>
       </div>
 
-      <style jsx global>{`
+      <style>{`
         @keyframes float {
           0%, 100% { transform: translateY(0); }
           50% { transform: translateY(-6px); }

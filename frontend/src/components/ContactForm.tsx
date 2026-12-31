@@ -31,7 +31,10 @@ export default function ContactForm({ config }: ContactFormProps) {
   });
 
   const { register, handleSubmit, formState, watch } = methods;
-  const { errors, isSubmitting, isValid } = formState;
+  const { errors, isSubmitting } = formState;
+
+  const registerField = (name: FieldPath<ContactMessage>) => register(name);
+  const registerConsent = (name: FieldPath<ContactMessage>) => register(name);
 
   // Track Turnstile token
   const token = watch("token");
@@ -76,7 +79,7 @@ export default function ContactForm({ config }: ContactFormProps) {
       setStatus("error");
       setErrorMessage("The message wasn't sent. Check your connection and try again.");
     } finally {
-      setStatus("sending" ? "sending" : "idle");
+      setStatus("idle");
     }
   };
 
@@ -104,7 +107,8 @@ export default function ContactForm({ config }: ContactFormProps) {
     <form ref={formRef} onSubmit={handleSubmit(onSubmit)} className="space-y-5" noValidate>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <Field
-          {...register("name")}
+          register={methods.register}
+          name="name"
           label="Name"
           type="text"
           error={errors.name?.message}
@@ -113,7 +117,8 @@ export default function ContactForm({ config }: ContactFormProps) {
           required
         />
         <Field
-          {...register("email")}
+          register={methods.register}
+          name="email"
           label="Email"
           type="email"
           error={errors.email?.message}
@@ -124,7 +129,8 @@ export default function ContactForm({ config }: ContactFormProps) {
       </div>
 
       <Field
-        {...register("subject")}
+        register={methods.register}
+        name="subject"
         label="Subject"
         type="text"
         error={errors.subject?.message}
@@ -134,7 +140,8 @@ export default function ContactForm({ config }: ContactFormProps) {
       />
 
       <Field
-        {...register("message")}
+        register={methods.register}
+        name="message"
         label="Message"
         type="textarea"
         rows={5}
@@ -148,7 +155,8 @@ export default function ContactForm({ config }: ContactFormProps) {
       </div>
 
       <ConsentCheckbox
-        {...register("consent")}
+        register={methods.register}
+        name="consent"
         error={errors.consent?.message}
         privacyUrl="/privacy-policy"
         cookieUrl="/cookie-policy"

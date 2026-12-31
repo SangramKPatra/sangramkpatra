@@ -63,7 +63,7 @@ export default function ContactSection() {
           </div>
 
           {/* Right column: form */}
-          <ContactForm />
+          <ContactForm config={content.contactForm} />
         </div>
       </div>
     </section>
