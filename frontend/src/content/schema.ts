@@ -1,5 +1,5 @@
 import { z } from "zod";
-import raw from "../../../../content.json";
+import raw from "../../../content.json";
 
 /** ISO date: YYYY-MM or YYYY-MM-DD. */
 const date = z

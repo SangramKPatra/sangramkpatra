@@ -59,7 +59,7 @@ async function checkContent() {
 
   // 5. Check image files exist
   const imagesDir = path.join(ROOT, "frontend/public/images");
-  const checkImage = (imgPath: string, context: string) => {
+  const checkImage = (imgPath, context) => {
     if (!imgPath) return;
     const fullPath = path.join(imagesDir, imgPath);
     if (!fs.existsSync(fullPath)) {

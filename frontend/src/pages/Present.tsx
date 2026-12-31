@@ -32,7 +32,7 @@ export default function Present() {
         setCurrent((c) => Math.max(c - 1, 0));
       } else if (KEY_ACTIONS.FIRST.includes(event.key)) {
         setCurrent(0);
-      } or else if (KEY_ACTIONS.LAST.includes(event.key)) {
+      } else if (KEY_ACTIONS.LAST.includes(event.key)) {
         setCurrent(slides.length - 1);
       } else if (KEY_ACTIONS.FULLSCREEN.includes(event.key)) {
         toggleFullscreen();

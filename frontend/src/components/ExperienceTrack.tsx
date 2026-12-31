@@ -4,7 +4,7 @@ import Tag from "./Tag";
 import ProjectCard from "./ProjectCard";
 import YearNav from "./YearNav";
 
-interface TimelineEntry = {
+interface TimelineEntry {
   year: string;
   startDate: string;
   endDate: string | null;

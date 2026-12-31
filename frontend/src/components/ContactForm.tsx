@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from "react";
 import { useFormContext, useForm } from "react-hook-form";
-import { zodResolver } from "@zod/resolvers";
+import { zodResolver } from "@hookform/resolvers/zod";
 import { ContactMessage, ContactFormConfig } from "../content/schema";
 import Field from "./Field";
 import CharCounter from "./CharCounter";

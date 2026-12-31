@@ -2,7 +2,11 @@
   "profile": {
     "name": "Sangram Kpatra",
     "role": "Developer & Designer",
-    "roleWords": ["Developer", "Designer", "Problem solver"],
+    "roleWords": [
+      "Developer",
+      "Designer",
+      "Problem solver"
+    ],
     "bio": "I build things that live on the web. I like making tools and interfaces that are simple, useful, and a little unexpected.",
     "status": "Available for freelance",
     "avatar": "portrait.webp",
@@ -18,34 +22,87 @@
     }
   },
   "skills": [
-    { "name": "React", "icon": "SiReact", "url": "https://react.dev" },
-    { "name": "TypeScript", "icon": "SiTypescript", "url": "https://www.typescriptlang.org" },
-    { "name": "Tailwind CSS", "icon": "SiTailwindcss", "url": "https://tailwindcss.com" },
-    { "name": "Node.js", "icon": "SiNodedotjs", "url": "https://nodejs.org" },
-    { "name": "Python", "icon": "SiPython", "url": "https://www.python.org" },
-    { "name": "Django", "icon": "SiDjango", "url": "https://www.djangoproject.com" },
-    { "name": "PostgreSQL", "icon": "SiPostgresql", "url": "https://www.postgresql.org" },
-    { "name": "Firebase", "icon": "SiFirebase", "url": "https://firebase.google.com" },
-    { "name": "Git", "icon": "SiGit", "url": "https://git-scm.com" }
+    {
+      "name": "React",
+      "icon": "SiReact",
+      "url": "https://react.dev"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "SiTypescript",
+      "url": "https://www.typescriptlang.org"
+    },
+    {
+      "name": "Tailwind CSS",
+      "icon": "SiTailwindcss",
+      "url": "https://tailwindcss.com"
+    },
+    {
+      "name": "Node.js",
+      "icon": "SiNodedotjs",
+      "url": "https://nodejs.org"
+    },
+    {
+      "name": "Python",
+      "icon": "SiPython",
+      "url": "https://www.python.org"
+    },
+    {
+      "name": "Django",
+      "icon": "SiDjango",
+      "url": "https://www.djangoproject.com"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "SiPostgresql",
+      "url": "https://www.postgresql.org"
+    },
+    {
+      "name": "Firebase",
+      "icon": "SiFirebase",
+      "url": "https://firebase.google.com"
+    },
+    {
+      "name": "Git",
+      "icon": "SiGit",
+      "url": "https://git-scm.com"
+    }
   ],
   "projects": [
     {
       "title": "Task Commander",
       "description": "A command-line task manager with natural language processing and smart scheduling.",
-      "tags": ["React", "TypeScript", "NLP"],
+      "tags": [
+        "React",
+        "TypeScript",
+        "NLP"
+      ],
       "image": "projects/task-commander.webp",
       "links": [
-        { "label": "Live demo", "url": "https://taskcommander.dev" },
-        { "label": "Source", "url": "https://github.com/sangramkpatra/task-commander" }
+        {
+          "label": "Live demo",
+          "url": "https://taskcommander.dev"
+        },
+        {
+          "label": "Source",
+          "url": "https://github.com/sangramkpatra/task-commander"
+        }
       ]
     },
     {
       "title": "Portfolio Site",
       "description": "A modern, responsive portfolio site with Present feature, timeline, and contact form.",
-      "tags": ["Vite", "React", "Tailwind"],
+      "tags": [
+        "Vite",
+        "React",
+        "Tailwind"
+      ],
       "image": "projects/portfolio-site.webp",
       "links": [
-        { "label": "Live demo", "url": "https://portfolio.sangramkpatra.com" }
+        {
+          "label": "Live demo",
+          "url": "https://portfolio.sangramkpatra.com"
+        }
       ]
     }
   ],
@@ -57,7 +114,11 @@
       "role": "Senior Developer",
       "company": "Tech Corp",
       "description": "Leading frontend development for enterprise applications.",
-      "tags": ["React", "TypeScript", "Node.js"]
+      "tags": [
+        "React",
+        "TypeScript",
+        "Node.js"
+      ]
     },
     {
       "year": "2022",
@@ -66,7 +127,11 @@
       "role": "Full Stack Developer",
       "company": "Startup Inc",
       "description": "Built and maintained multiple web applications using modern frameworks.",
-      "tags": ["React", "Python", "Django"]
+      "tags": [
+        "React",
+        "Python",
+        "Django"
+      ]
     }
   ],
   "achievements": [
@@ -78,10 +143,82 @@
       "date": "2024-11"
     }
   ],
-  "timeline": [],
+  "timeline": [
+    {
+      "year": "2022",
+      "startDate": "2022-01-01",
+      "endDate": "2023-12-31",
+      "role": "Full Stack Developer",
+      "company": "Startup Inc",
+      "type": "job",
+      "description": "Built and maintained multiple web applications using modern frameworks.",
+      "tags": [
+        "React",
+        "Python",
+        "Django"
+      ]
+    },
+    {
+      "year": "2024",
+      "startDate": "2024-01",
+      "endDate": null,
+      "role": "Task Commander",
+      "company": "Project",
+      "type": "project",
+      "description": "A command-line task manager with natural language processing and smart scheduling.",
+      "tags": [
+        "React",
+        "TypeScript",
+        "NLP"
+      ]
+    },
+    {
+      "year": "2024",
+      "startDate": "2024-01",
+      "endDate": null,
+      "role": "Portfolio Site",
+      "company": "Project",
+      "type": "project",
+      "description": "A modern, responsive portfolio site with Present feature, timeline, and contact form.",
+      "tags": [
+        "Vite",
+        "React",
+        "Tailwind"
+      ]
+    },
+    {
+      "year": "2024",
+      "startDate": "2024-01-01",
+      "endDate": null,
+      "role": "Senior Developer",
+      "company": "Tech Corp",
+      "type": "job",
+      "description": "Leading frontend development for enterprise applications.",
+      "tags": [
+        "React",
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "year": "2024",
+      "startDate": "2024-11",
+      "endDate": null,
+      "role": "Developer of the Year",
+      "company": "Tech Association",
+      "type": "highlight",
+      "description": "Recognized for outstanding contributions to open source and internal tools.",
+      "tags": []
+    }
+  ],
   "contactForm": {
     "invitation": "Questions, ideas, or a project in mind? Send a message and I'll get back to you within two days.",
     "successMessage": "Message sent. I'll reply within two days.",
-    "limits": { "name": 50, "email": 50, "subject": 50, "message": 500 }
+    "limits": {
+      "name": 50,
+      "email": 50,
+      "subject": 50,
+      "message": 500
+    }
   }
 }
